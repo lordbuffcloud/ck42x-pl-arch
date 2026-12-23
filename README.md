@@ -1,5 +1,8 @@
 # ck42x-pl-arch
 
+> gold on black. sting once.
+
+
 **CK42X Payload Lab Architect** — a cross-platform TUI for authorized Flipper Zero training labs.
 
 Source: https://github.com/lordbuffcloud/ck42x-pl-arch
