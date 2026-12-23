@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# deploy: pl-arch core utilities
+# gold on black. sting once.
+
 from __future__ import annotations
 
 import json

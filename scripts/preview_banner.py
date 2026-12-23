@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# preview_banner: pl-arch core utilities
+# gold on black. sting once.
+
 import sys
 from pathlib import Path
 

@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# serial_cli: pl-arch core utilities
+# gold on black. sting once.
+
 from __future__ import annotations
 
 import re
